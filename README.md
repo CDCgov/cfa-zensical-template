@@ -1,5 +1,9 @@
 # CFA zensical template
 
+***This repo is deprecated. Use <https://github.com/cdcent/cfa-repo-template> instead.***
+
+---
+
 _Formerly cfa-mkdocs-repo_
 
 [zensical](https://zensical.org/docs/get-started/) is a tool for building simple static documentation from Markdown files, with extensions allowing for:
